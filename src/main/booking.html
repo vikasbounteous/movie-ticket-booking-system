@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Booking Demo</title>
+</head>
+<body>
+
+<h1>Movie Booking Demo</h1>
+
+Username:
+<input type="text" id="username"><br><br>
+
+Password:
+<input type="password" id="password"><br><br>
+
+<button id="loginBtn" onclick="login()">Login</button>
+
+<p id="message"></p>
+
+<script>
+    function login() {
+        document.getElementById("message").innerText =
+            "Login successful";
+    }
+</script>
+
+</body>
+</html>

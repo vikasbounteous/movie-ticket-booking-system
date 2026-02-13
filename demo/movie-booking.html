@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Booking</title>
+
+    ```
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+        }
+
+        .booking-container {
+            background: #ffffff;
+            padding: 40px;
+            width: 350px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        label {
+            display: block;
+            text-align: left;
+            margin-top: 10px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        select {
+            width: 100%;
+            padding: 12px;
+            margin-top: 6px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        select:focus {
+            border-color: #667eea;
+            outline: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            background: #667eea;
+            color: white;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #5a67d8;
+        }
+
+        #message {
+            margin-top: 15px;
+            font-weight: bold;
+            color: green;
+        }
+    </style>
+    ```
+
+</head>
+
+<body>
+
+<div class="booking-container">
+
+    ```
+    <h1>Movie Ticket Booking</h1>
+
+    <label for="movie">Select Movie</label>
+    <select id="movie">
+        <option>Avengers</option>
+        <option>Avatar</option>
+    </select>
+
+    <label for="seat">Select Seat</label>
+    <select id="seat">
+        <option>Seat 1</option>
+        <option>Seat 2</option>
+    </select>
+
+    <button onclick="book()">Book Ticket</button>
+
+    <p id="message"></p>
+    ```
+
+</div>
+
+<script>
+    function book() {
+        const movie = document.getElementById("movie").value;
+        const seat = document.getElementById("seat").value;
+
+        document.getElementById("message").innerText =
+            "Booking Successful";
+    }
+</script>
+
+</body>
+</html>
