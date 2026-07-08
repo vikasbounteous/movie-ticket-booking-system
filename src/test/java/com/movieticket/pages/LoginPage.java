@@ -17,6 +17,10 @@ public class LoginPage {
         page.click("button");
     }
 
+    public String getErrorMessage() {
+        return page.textContent("#message");
+    }
+
     public boolean isOnBookingPage() {
         return page.title().contains("Movie Booking");
     }

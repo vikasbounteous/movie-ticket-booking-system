@@ -10,8 +10,12 @@ public class MovieBookingPage {
     }
 
     public void selectMovieAndSeat() {
-        page().selectOption("#movie", "Avengers");
-        page().selectOption("#seat", "Seat 1");
+        selectMovieAndSeat("Avengers", "Seat 1");
+    }
+
+    public void selectMovieAndSeat(String movie, String seat) {
+        page().selectOption("#movie", movie);
+        page().selectOption("#seat", seat);
     }
 
     public void bookTicket() {
